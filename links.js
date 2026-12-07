@@ -10,13 +10,21 @@
  *      (GitHub Pages, branch main, pasta raiz).
  *
  * Contas ainda não criadas: deixe as URLs vazias até o perfil existir.
- * Handles planejados: Lume @lumemisterios · The If Machine @theifmachine
+ * 07/12/2026: links preenchidos com as contas existentes (rascunho, página ainda não publicada).
+ * Lume: YouTube @lumemisterios-ofc · Instagram @lumemisterios · TikTok @lume.martins (muda em 14/12)
+ * The If Machine: Instagram @the.ifmachine · TikTok @theifmachine · YouTube pendente
  */
 window.LINKS_CONFIG = {
   siteBase: "https://manofox.github.io/gbc_lume-ifmachine",
 
   lume: {
     handle: "@lumemisterios",
+    // @ mostrado em cada botão (a Lume tem @ diferentes em cada rede).
+    handles: {
+      youtube: "@lumemisterios-ofc",
+      tiktok: "@lume.martins", // TODO 14/12: trocar junto com o link do TikTok
+      instagram: "@lumemisterios"
+    },
     name: {
       pt: "Lume · Mistérios",
       en: "Lume · Mysteries",
@@ -28,14 +36,20 @@ window.LINKS_CONFIG = {
       es: "Misterios y casos reales, contados con cuidado y con fuentes."
     },
     links: {
-      youtube: "",
-      tiktok: "",
-      instagram: ""
+      youtube: "https://www.youtube.com/@lumemisterios-ofc",
+      // TODO 14/12: o TikTok da Lume hoje é @lume.martins; trocar para https://www.tiktok.com/@lumemisterios (ou parecido) quando o nome/@ mudar.
+      tiktok: "https://www.tiktok.com/@lume.martins",
+      instagram: "https://www.instagram.com/lumemisterios"
     }
   },
 
   ifmachine: {
     handle: "@theifmachine",
+    handles: {
+      youtube: "@theifmachine", // TODO: canal ainda não criado
+      tiktok: "@theifmachine",
+      instagram: "@the.ifmachine"
+    },
     name: {
       pt: "The If Machine",
       en: "The If Machine",
@@ -47,9 +61,10 @@ window.LINKS_CONFIG = {
       es: "Un “qué pasaría si” atrevido de cada vez, respondido con ciencia de verdad."
     },
     links: {
+      // TODO: canal do YouTube do The If Machine ainda não foi criado (planejado @theifmachine). Colocar a URL quando existir.
       youtube: "",
-      tiktok: "",
-      instagram: ""
+      tiktok: "https://www.tiktok.com/@theifmachine",
+      instagram: "https://www.instagram.com/the.ifmachine"
     }
   },
 

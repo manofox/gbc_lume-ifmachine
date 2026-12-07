@@ -52,7 +52,8 @@
     platforms.forEach(function (platform) {
       var url = (links[platform] || "").trim();
       var label = t(platform);
-      var handle = channel.handle || "";
+      // @ por rede, quando o canal usa @ diferentes (ex.: Lume); senão usa o @ geral do canal.
+      var handle = ((channel.handles && channel.handles[platform]) || channel.handle || "").trim();
       var icon = '<span class="btn__icon-wrap">' + (ICONS[platform] || "") + "</span>";
       if (url) {
         html +=
